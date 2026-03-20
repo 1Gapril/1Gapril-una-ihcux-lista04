@@ -1,0 +1,14 @@
+c:\Users\325140970\LabDotnet\SistemaRobusto\bin\Debug\net10.0\SistemaRobusto.exe
+C:\Users\325140970\LabDotnet\SistemaRobusto\bin\Debug\net10.0\SistemaRobusto.deps.json
+C:\Users\325140970\LabDotnet\SistemaRobusto\bin\Debug\net10.0\SistemaRobusto.runtimeconfig.json
+c:\Users\325140970\LabDotnet\SistemaRobusto\bin\Debug\net10.0\SistemaRobusto.dll
+c:\Users\325140970\LabDotnet\SistemaRobusto\bin\Debug\net10.0\SistemaRobusto.pdb
+c:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\SistemaRobusto.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\SistemaRobusto.AssemblyInfoInputs.cache
+c:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\SistemaRobusto.AssemblyInfo.cs
+c:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\SistemaRobusto.csproj.CoreCompileInputs.cache
+c:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\SistemaRobusto.dll
+c:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\refint\SistemaRobusto.dll
+c:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\SistemaRobusto.pdb
+C:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\SistemaRobusto.genruntimeconfig.cache
+C:\Users\325140970\LabDotnet\SistemaRobusto\obj\Debug\net10.0\ref\SistemaRobusto.dll
